@@ -319,7 +319,7 @@ csr:
         O: Hyperledger
         OU: Fabric
    hosts:
-     - b465a57d2737
+     - 32f1aa3910e6
      - localhost
    ca:
       expiry: 131400h

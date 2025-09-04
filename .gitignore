@@ -1,12 +1,13 @@
-# Node.js
-node_modules/
+# Dependencies (specific to your 'application' folder)
+/application/node_modules/
 npm-debug.log*
-*.log
 
-*.tar.gz
+# Log files (ignoring the entire folder is often cleaner)
+/application/logs/
 
 # Blockchain Wallets & Private Keys (CRITICAL - DON'T UPLOAD)
-application/wallet/
+# Your rules here are excellent and have been kept
+/application/wallet/
 **/wallet/
 **/*-priv-key
 **/keystore/
@@ -28,3 +29,4 @@ Thumbs.db
 # IDE Files
 .vscode/
 .idea/
+
